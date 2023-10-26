@@ -1,1 +1,2 @@
-![WhatsApp Image 2023-10-25 at 9 52 23 AM](https://github.com/ErickReyes894/Repositoriotareas/assets/142378607/5a48f950-3aa8-49f6-b64b-f82e21fee4a7)
+
+[figura de box-256 (1) (1).pdf](https://github.com/ErickReyes894/Repositoriotareas/files/13172307/figura.de.box-256.1.1.pdf)
